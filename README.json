@@ -70,10 +70,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-09-04T01:13:20Z",
-            "open_issues": 52,
+            "open_issues": 54,
             "owner": "enaqx",
             "repo": "awesome-react",
-            "stars": 75446,
+            "stars": 75453,
             "topics": [
               "awesome",
               "awesome-list",
@@ -102,10 +102,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-11-03T16:02:10Z",
-            "open_issues": 120,
+            "open_issues": 121,
             "owner": "vuejs",
             "repo": "awesome-vue",
-            "stars": 73453,
+            "stars": 73451,
             "topics": []
           },
           "first_seen": "2026-08-29T02:21:18.783Z"
@@ -126,7 +126,7 @@
             "open_issues": 1,
             "owner": "AllThingsSmitty",
             "repo": "css-protips",
-            "stars": 30309,
+            "stars": 30308,
             "topics": [
               "accessibility",
               "awesome-list",
@@ -159,7 +159,7 @@
             "open_issues": 0,
             "owner": "aniftyco",
             "repo": "awesome-tailwindcss",
-            "stars": 15240,
+            "stars": 15239,
             "topics": [
               "apps",
               "awesome",
@@ -218,7 +218,7 @@
             "open_issues": 112,
             "owner": "mendel5",
             "repo": "alternative-front-ends",
-            "stars": 9270,
+            "stars": 9269,
             "topics": [
               "adblock",
               "alternative",
@@ -258,7 +258,7 @@
             "open_issues": 19,
             "owner": "diegocard",
             "repo": "awesome-html5",
-            "stars": 2833,
+            "stars": 2834,
             "topics": [
               "awesome",
               "awesome-list",
@@ -280,7 +280,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-23T05:46:44Z",
-            "open_issues": 82,
+            "open_issues": 84,
             "owner": "TheComputerM",
             "repo": "awesome-svelte",
             "stars": 2183,
@@ -332,7 +332,7 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-29T09:42:04Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "janosh",
             "repo": "awesome-sveltekit",
             "stars": 1333,
@@ -384,11 +384,11 @@
             "id": 21540759,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-28T11:51:08Z",
-            "open_issues": 98,
+            "last_commit": "2026-11-30T23:56:27Z",
+            "open_issues": 97,
             "owner": "avelino",
             "repo": "awesome-go",
-            "stars": 196745,
+            "stars": 196969,
             "topics": [
               "awesome",
               "awesome-list",
@@ -413,10 +413,10 @@
             "language": null,
             "license": "WTFPL",
             "last_commit": "2026-10-30T20:46:41Z",
-            "open_issues": 94,
+            "open_issues": 95,
             "owner": "ziadoz",
             "repo": "awesome-php",
-            "stars": 32818,
+            "stars": 32821,
             "topics": [
               "awesome",
               "awesome-lists",
@@ -445,7 +445,7 @@
             "open_issues": 7,
             "owner": "wsvincent",
             "repo": "awesome-django",
-            "stars": 11315,
+            "stars": 11314,
             "topics": [
               "awesome",
               "awesome-list",
@@ -493,7 +493,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-06T16:11:13Z",
-            "open_issues": 31,
+            "open_issues": 32,
             "owner": "ramnes",
             "repo": "awesome-mongodb",
             "stars": 2684,
@@ -575,7 +575,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-04-25T14:15:25Z",
-            "open_issues": 49,
+            "open_issues": 50,
             "owner": "danhuss",
             "repo": "awesome-sql",
             "stars": 456,
@@ -804,7 +804,7 @@
             "open_issues": 95,
             "owner": "fabacab",
             "repo": "awesome-cybersecurity-blueteam",
-            "stars": 5687,
+            "stars": 5690,
             "topics": [
               "awesome-list",
               "blue-team",
@@ -833,7 +833,7 @@
             "open_issues": 1,
             "owner": "LuNiZz",
             "repo": "siber-guvenlik-sss",
-            "stars": 3643,
+            "stars": 3644,
             "topics": [
               "siberguvenlik"
             ]
@@ -853,7 +853,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-23T05:46:44Z",
-            "open_issues": 82,
+            "open_issues": 84,
             "owner": "TheComputerM",
             "repo": "awesome-svelte",
             "stars": 2183,
@@ -893,7 +893,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T01:29:46.366Z",
+    "last_updated": "2026-12-01T09:01:29.271Z",
     "original_repository_info": {
       "archived": false,
       "description": "Bu Github repository'si, web geliştirme alanına yeni başlayanlar için bir rehberdir. Front-end ve back-end konularına odaklanan rehberde, HTML, CSS, JavaScript, UI frameworkleri, sunucu tarafı programlama dilleri gibi konular ele alınmaktadır. Bu kaynaklar, web geliştirme konusunda temel bilgileri öğrenmek isteyenler için harika bir başlangıç nokta",
